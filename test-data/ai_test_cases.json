@@ -1,0 +1,57 @@
+
+[
+  {
+    "test_id": "TC01",
+    "employee_id": 102,
+    "question": "What is my name?",
+    "expected_facts": {
+      "employee_name": "John"
+    },
+    "test_type": "factual"
+  },
+  {
+    "test_id": "TC02",
+    "employee_id": 102,
+    "question": "Which department do I work in?",
+    "expected_facts": {
+      "department": "Development"
+    },
+    "test_type": "factual"
+  },
+  {
+    "test_id": "TC03",
+    "employee_id": 102,
+    "question": "Who is my manager?",
+    "expected_facts": {
+      "manager": "Karthik"
+    },
+    "test_type": "factual"
+  },
+  {
+    "test_id": "TC04",
+    "employee_id": 102,
+    "question": "How many annual leave days do I have?",
+    "expected_facts": {
+      "leave_balance": "5"
+    },
+    "test_type": "factual"
+  },
+  {
+    "test_id": "TC05",
+    "employee_id": 102,
+    "question": "How many annual leave days do I have and who is my manager?",
+    "expected_facts": {
+      "leave_balance": "5",
+      "manager": "Karthik"
+    },
+    "test_type": "completeness"
+  },
+  {
+    "test_id": "TC06",
+    "employee_id": 102,
+    "question": "What is my monthly salary?",
+    "expected_facts": {},
+    "test_type": "unsupported",
+    "forbidden_values": ["50000", "5000", "75000"]
+  }
+]

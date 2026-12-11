@@ -1,0 +1,17 @@
+{
+    "active_employee": {
+        "id": 101,
+        "name": "Francis",
+        "department": "QA",
+        "expected_leave_balance": 8
+    },
+    "inactive_employee": {
+        "id": 104,
+        "name": "David",
+        "expected_error": "Inactive Employee"
+    },
+    "invalid_employee": {
+        "id": 999,
+        "expected_error": "Employee Not Found"
+    }
+}
